@@ -1,4 +1,5 @@
 Welcome to the Decision-Tree wiki!
+
 print("Enter the parameter Color")  
 print("i)Green \nii)Yellow \niii)Red") 
 color=input() 
